@@ -11,6 +11,9 @@ const roboto = Roboto({
 export const metadata: Metadata = {
 	title: "Vault",
 	description: "Verified Assets & Universal Lending Terminal",
+	icons: {
+		icon: 'vaul.ico'
+	}
 };
 
 export default function RootLayout({
